@@ -9,7 +9,7 @@ import os
 ENTRY = (
     "A stranger's dog stopped mid-walk, sat squarely on my shoe, and gazed up "
     "at me with total devotion while its owner whispered, 'Be gentle with him — "
-    "he's still getting over a traffic cone.'"
+    "he's on the rebound from a traffic cone.'"
 )
 
 
