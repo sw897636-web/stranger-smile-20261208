@@ -7,9 +7,9 @@ No network, no secrets, no arguments. The sentence is the whole entry.
 import os
 
 ENTRY = (
-    "A stranger's dog stopped mid-walk, planted itself on my shoe like it had "
-    "chosen me, and its owner laughed, 'He does that to everyone — "
-    "congratulations, you've been adopted.'"
+    "A stranger's dog stopped mid-walk, sat squarely on my shoe, and gazed up "
+    "at me with total devotion while its owner whispered, 'Be gentle with him — "
+    "he's still getting over a traffic cone.'"
 )
 
 
